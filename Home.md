@@ -10,8 +10,11 @@ Quantarhei provides Python code (optimized with Numpy) for all its implemented m
 
 In the first developmental stage, we concentrate on bringing to you tools to quickly build essential components of a quantum mechanical simulation, such as Hamiltonian and other operators, relaxation tensors, various initial conditions for density matrix etc. 
 
-#### Dive into Quantarhei here
+Dive into Quantarhei here:
 * [[Simple Code Examples|Simple Code Examples]]
 
 ### Status of Quanterhei
 Currently, Quantarhei is at its experimental stage. Current version is 0.0.1.dev0. 
+
+### Download
+Quantarhei is available in source form on [GitHub]. Its distributions will be soon available from [PyPI] for install with `pip` command.
