@@ -1,1 +1,1 @@
-[[Home]]
+[[Home]] | [[Code Examples|Simple Code Examples]]
