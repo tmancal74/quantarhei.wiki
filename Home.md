@@ -17,4 +17,4 @@ Dive into Quantarhei here:
 Currently, Quantarhei is at its experimental stage. Current version is 0.0.1.dev0. 
 
 ### Download
-Quantarhei is available in source form on [GitHub]. Its distributions will be soon available from [PyPI] for install with `pip` command.
+Quantarhei is available in source form on [GitHub](https://github.com/tmancal74/quantarhei). Its distributions will be soon available from [PyPI] for install with `pip` command.
