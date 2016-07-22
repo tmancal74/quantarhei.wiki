@@ -2,6 +2,9 @@
 
 ### Here are few demonstrations of Quantarhei usage
 
+* [[Creating a Hamiltonian of a two level molecule|Two-level Molecule]]
+* [[Creating a dimer of two-level molecules|Dimer of two-level molecules]]
+
 #### Creating a Hamiltonian of a two level molecule:
 
     # This is one of the ways to import Quantarhei package
@@ -67,4 +70,3 @@ This results in
      [ 0.   0.1  1. ]]
 
 By default, Quantarhei Aggregate object builds a Hamiltonian of an aggregate of molecules using maximum one excited state per molecule. This is a so-called Frenkel exciton Hamiltonian in single exciton approximation.
-
