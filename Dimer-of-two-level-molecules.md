@@ -1,31 +1,39 @@
 ### Creating a dimer of two-level molecules
 
-    # This is a preferred way to import Quantarhei
-    # You have a full control over what is imported
+The preferred way to import Quantarhei is to explicitly import individual components. 
+This way you have a full control over what is imported
+
     from quantarhei import Molecule, Aggregate
     
-    # We create two molecules with the same energies
+Let us create two molecules with the same energies
+
     en = [0.0 1.0]
     m1 = Molecule("Mol1",en)
     m2 = Molecule("Mol2",en)
 
-    # We create an Aggregate object
+and an Aggregate object
+
     ag = Aggregate("Homodimer")
 
-    # and add the molecules to it
+to which we add the molecules
+
     ag.add_Molecule(m1)
     ag.add_Molecule(m2)
 
-    # we set resonance interaction between excited states of the molecules
+Now we set resonance interaction between excited states of the molecules
+
     ag.set_resonance_coupling(0,1,0.1)
 
-    # Aggregate object has to be built before it is used
+Aggregate object is now ready to be built. This has to be done before it is used
+
     ag.build()
 
-    # This time we ask the Aggregate to give us Hamiltonian
+Now we ask the Aggregate to give us Hamiltonian
+
     H = ag.get_Hamiltonian()
 
-    # and we print it
+and we print it
+
     print(H)
 
 This results in
