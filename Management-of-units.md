@@ -1,4 +1,4 @@
-Quantarhei provides to some extent an automatic handling of units of physical quantities like energy, time, frequency etc. Default units are those which are used for numerical calculations. Time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one. These units, however, might not be the ones in which you are used to think. Quantarhei provides context managers which handle units for certain objects. 
+Quantarhei provides to some extent an automatic handling of units of physical quantities like energy, time, frequency etc. Default units are those which are used for numerical calculations and they are the following: time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one, etc.. These units, however, might not be the ones in which you are used to think. Quantarhei provides context managers which handle units for certain objects. 
 
 We will use Hamiltonian as an example. [[Here|Two level Molecule]] created a Hamiltonian of a two level molecule. This was done without any context manager so the default units were used. Let us create a Hamiltonian with the units of inverse centimeters which is common in spectroscopy.
 
@@ -10,5 +10,49 @@ We will use Hamiltonian as an example. [[Here|Two level Molecule]] created a Ham
     with energy_units("1/cm"):
         m = Molecule("Molecule with units",en)
 
+Now we get the Hamiltonian and print it to see what are the values of its matrix elements.
+
+    H = m.get_Hamiltonian()
+    print(H)
+
+The output might be a bit surprising, because it is not in inverse centimeters
+
+    quantarhei.Hamiltonian object
+    =============================
+    units of energy 2pi/fs
+    data = 
+    [[ 0.          0.        ]
+     [ 0.          2.35456446]]
+
+This is because we are again outside of a context manager's scope. To get the output in inverse cm, we need to do the following:
+
+    with energy_units("1/cm"):
+        print(H)
+
+Now we get
+
+    quantarhei.Hamiltonian object
+    =============================
+    units of energy 1/cm
+    data = 
+    [[     0.      0.]
+     [     0.  12500.]]
+
+Context managers of the units are meant to help you define physical quantities in units of your convenience. Internally,
+all objects are stored in the default units, and they are only converted to other units only if explicitly required by the user. Even then, what you get is a copy of the internal data. Compare the following:
+
+    with energy_units("eV"):
+        print("Managed data: \n", H.data)
+        print("\nRaw data:\n",H._data)
+
+We get the following output
+
+    Managed data: 
+     [[ 0.          0.        ]
+     [ 0.          1.54980247]]
+
+    Raw data:
+     [[ 0.          0.        ]
+     [ 0.          2.35456446]]
 
 
