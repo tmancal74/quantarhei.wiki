@@ -23,10 +23,13 @@ The following comes when we plot the newly created correlation function
 
     cf.plot()
 
+[[https://github.com/tmancal74/quantarhei/blob/master/figs/corfce_t_00001.png]]
+
 Fourier transform of the Correlation function is sometimes called spectral density (see e.g. [1]), but there is a different, more common definition of spectral density, which we use in the SpectralDensity class, and which we discuss below. For now, we can have a look at the Fourier transform
 
     FT = cf.get_Fourier_transform()
     FT.plot()
 
+[[https://github.com/tmancal74/quantarhei/blob/master/figs/corfce_om_00001.png]]
 
 
