@@ -1,5 +1,5 @@
 # Content
 
-[[Welcome|Home]]
+[[Home|Home]]
 
 [[Simple Code Examples|Simple Code Examples]]
