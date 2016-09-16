@@ -1,5 +1,7 @@
 Bath (or energy gap) correlation functions and spectral densities are some of the most important quantities in the theory of open molecular systems and the theory of their spectroscopy. Quantarhei provides the most common forms of these functions to be used as essential inputs for calculations of open quantum system dynamics. 
 
+## Bath correlation function
+
 To define a bath correlation function in Quantarhei is easy. First the CorrelationFunction class is imported
 
     from quantarhei import CorrelationFunction
@@ -31,5 +33,7 @@ Fourier transform of the Correlation function is sometimes called spectral densi
     FT.plot()
 
 [[https://github.com/tmancal74/quantarhei/blob/master/figs/corfce_om_00001.png]]
+
+## Spectral density
 
 
