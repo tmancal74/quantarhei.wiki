@@ -6,7 +6,7 @@ To define a bath correlation function in Quantarhei is easy. First the Correlati
 
 Because there are many different possible functional forms of correlation functions with possibly very different parameters, the constructir of CorrelationFunction accepts a dictionary of parameters. For every type of correlation function, you have to consult documentation to figure out the required parameters. Let us create parameter set for an overdamped Brownian correlation function. It reads as
 
-    params = {"ftype":"OverdampedBrownian", "reorg":20, "corrtime":100, "T":300}
+    params = {"ftype":"OverdampedBrownian", "reorg":20, "cortime":100, "T":100}
 
 Correlation function is time dependent quantity. Time has special place in Quantarhei. Most often, one has to define a TimeAxis object, which specifies the time interval on which fuctions and calculations are define. If not specified otherwise, time is specified in femto-seconds
 
