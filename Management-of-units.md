@@ -55,4 +55,7 @@ We get the following output
      [[ 0.          0.        ]
      [ 0.          2.35456446]]
 
+While the former output is converted to eV, the latter is still in the internal units. 
+
+Context managers handling units can be arbitrarily nested.
 
