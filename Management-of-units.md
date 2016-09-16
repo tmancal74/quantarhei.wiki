@@ -19,7 +19,7 @@ The output might be a bit surprising, because it is not in inverse centimeters
 
     quantarhei.Hamiltonian object
     =============================
-    units of energy 2pi/fs
+    units of energy rad/fs
     data = 
     [[ 0.          0.        ]
      [ 0.          2.35456446]]
