@@ -14,7 +14,7 @@ Correlation function is time dependent quantity. Time has special place in Quant
 
 We specified the start of the time interval (0.0), number of steps (1000) and the time step (0.1), all in femto-seconds. 
 
-The correlation function parameter "reorg", the so-called reorgnization energy, is meant to be 20 1/cm. We have to make sure it is understood that way. We do this with a context manager which specifies the units we use. Inside the scope if the context manager, we create the correlation function object
+The correlation function parameter "reorg", the so-called reorgnization energy, is meant to be 20 1/cm. We have to make sure it is understood that way. We do this with a context manager which specifies the units we use (see [[Management of units|Management of units]] section). Inside the scope if the context manager, we create the correlation function object
 
     with energy_units("1/cm"):
         cf = CorrelationFunction(ta,params)
