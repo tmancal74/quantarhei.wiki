@@ -36,4 +36,9 @@ Fourier transform of the Correlation function is sometimes called spectral densi
 
 ## Spectral density
 
+### References
+
+[1] S. Mukamel, Principles of nonlinear spectroscopy, Oxford University Press, Oxford, 1995
+
+
 
