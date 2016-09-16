@@ -1,11 +1,11 @@
 # Content
 
-## General
+### General
 [[Home|Home]]
 
-## Code and Usage
+### Code and Usage
 [[Simple Code Examples|Simple Code Examples]]
 
-## Organization of Quantarhei package
+### Organisation of the Quantarhei package
 [[Helpful technicalities| Helpful technicalities]]
 
