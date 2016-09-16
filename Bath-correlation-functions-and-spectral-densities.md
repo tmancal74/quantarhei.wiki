@@ -19,5 +19,14 @@ The correlation function parameter "reorg", the so-called reorgnization energy, 
     with energy_units("1/cm"):
         cf = CorrelationFunction(ta,params)
 
+The following comes when we plot the newly created correlation function
+
+    cf.plot()
+
+Fourier transform of the Correlation function is sometimes called spectral density (see e.g. [1]), but there is a different, more common definition of spectral density, which we use in the SpectralDensity class, and which we discuss below. For now, we can have a look at the Fourier transform
+
+    FT = cf.get_Fourier_transform()
+    FT.plot()
+
 
 
