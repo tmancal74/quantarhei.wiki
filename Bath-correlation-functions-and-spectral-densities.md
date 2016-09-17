@@ -36,7 +36,7 @@ Fourier transform of the Correlation function is sometimes called spectral densi
 
 ## Spectral density
 
-Bath correlation function and its Fourier transform are temperature dependent quantities.
+Bath correlation function and its Fourier transform are temperature dependent quantities. To specify system-bath interaction on a similar level as a Hamiltonian operator does, one would like to find a temperature independent quantity which would do the job.
 
 ### References
 
