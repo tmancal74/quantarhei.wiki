@@ -6,17 +6,17 @@ To define a bath correlation function in Quantarhei is easy. First the Correlati
 
     from quantarhei import CorrelationFunction
 
-Because there are many different possible functional forms of correlation functions with possibly very different parameters, the constructir of CorrelationFunction accepts a dictionary of parameters. For every type of correlation function, you have to consult documentation to figure out the required parameters. Let us create parameter set for an overdamped Brownian correlation function. It reads as
+Because there are many different possible functional forms of correlation functions with possibly very different parameters, the constructor of the CorrelationFunction class accepts a dictionary of parameters. For every type of correlation function, you have to consult documentation to figure out the required parameters. Let us create parameter set for an overdamped Brownian correlation function. It reads as
 
     params = {"ftype":"OverdampedBrownian", "reorg":20, "cortime":100, "T":100}
 
-Correlation function is time dependent quantity. Time has special place in Quantarhei. Most often, one has to define a TimeAxis object, which specifies the time interval on which fuctions and calculations are define. If not specified otherwise, time is specified in femto-seconds
+Correlation function is a time dependent quantity. Time has special place in Quantarhei. Most often, one has to define a TimeAxis object, which specifies the time interval on which fuctions and calculations are define. If not specified otherwise, time is given in femto-seconds
 
     ta = TimeAxis(0.0,1000,0.1)
 
 We specified the start of the time interval (0.0), number of steps (1000) and the time step (0.1), all in femto-seconds. 
 
-The correlation function parameter "reorg", the so-called reorgnization energy, is meant to be 20 1/cm. We have to make sure it is understood that way. We do this with a context manager which specifies the units we use (see [[Management of units|Management of units]] section). Inside the scope if the context manager, we create the correlation function object
+The correlation function parameter "reorg", the so-called reorgnization energy, is meant to be 20 1/cm. We have to make sure it is understood that way. We do this with a context manager which specifies the units we use for energy (see [[Management of units|Management of units]] section). Inside the scope if the context manager, we create the correlation function object
 
     with energy_units("1/cm"):
         cf = CorrelationFunction(ta,params)
