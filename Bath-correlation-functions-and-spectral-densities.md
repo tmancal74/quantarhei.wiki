@@ -36,6 +36,8 @@ Fourier transform of the Correlation function is sometimes called spectral densi
 
 ## Spectral density
 
+Bath correlation function and its Fourier transform are temperature dependent quantities.
+
 ### References
 
 [1] S. Mukamel, Principles of nonlinear spectroscopy, Oxford University Press, Oxford, 1995
