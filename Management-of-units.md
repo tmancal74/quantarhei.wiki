@@ -1,6 +1,6 @@
-Quantarhei provides to some extent an automatic handling of units of physical quantities like energy, time, frequency etc. Default units are those which are used for numerical calculations and they are the following: time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one, etc.. These units, however, might not be the ones in which you are used to think. Quantarhei provides context managers which handle units for certain objects. 
+Quantarhei provides a (to some extent) automatic handling of units of physical quantities like energy, time, frequency etc. As a Default it uses units which are used internally for numerical calculations. These are the following: time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one, etc.. These units, however, might not be the ones in which you are used to think. Quantarhei therefore provides so-called context managers to enable you to work in units of your choice when you work with certain objects. 
 
-We will use Hamiltonian as an example. [[Here|Two level Molecule]] created a Hamiltonian of a two level molecule. This was done without any context manager so the default units were used. Let us create a Hamiltonian with the units of inverse centimeters which is common in spectroscopy.
+We will use Hamiltonian as an example. [[Here|Two level Molecule]] we showed how to create a Hamiltonian of a two level molecule. This was done without any context manager so the default units were used. Let us create a Hamiltonian with the units of inverse centimeters. This energy unit is common in spectroscopy.
 
     from quantarhei import Molecule
     from quantarhei import energy_units
@@ -24,7 +24,7 @@ The output might be a bit surprising, because it is not in inverse centimeters
     [[ 0.          0.        ]
      [ 0.          2.35456446]]
 
-This is because we are again outside of a context manager's scope. To get the output in inverse cm, we need to do the following:
+This is because we printed outside of a context manager's scope. To get the output in inverse cm, we need to do the following:
 
     with energy_units("1/cm"):
         print(H)
