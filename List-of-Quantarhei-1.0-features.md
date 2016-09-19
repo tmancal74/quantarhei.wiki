@@ -1,3 +1,7 @@
+### Problem definition features
+* Full control over units of energy, frequency, wavelength, time, temperature, transition dipole and distance
+* Full control over basis representation of quantum operators
+
 ### Building blocks
 * N-level molecules with vibrational modes
 * Non-adiabatic couplings between electronic states
