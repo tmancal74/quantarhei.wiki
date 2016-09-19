@@ -7,12 +7,6 @@
 * Purely electronic Frenkel exciton model with 2 level molecules, no adiabatic coupling, no CT states
 * Electronic Frenkel exciton model with arbitrary number of linearly coupled vibrational modes per site (2 level molecules, no CT states)
 
-### Spectroscopy
-* Linear absorption 
-* (Time resolved) Fluorescence
-* Impulsive 2DES
-* CD of molecular aggregates
-
 ### Dissiption theories
 * Standard Redfield
 * Time-dependent standard Redfield
@@ -29,7 +23,16 @@
 * Coherent propagation of density matrix
 * Dissipative dynamics with arbitrary tensor
 
+### Spectroscopy
+* Linear absorption 
+* (Time resolved) Fluorescence
+* Impulsive 2DES
+* CD of molecular aggregates
+
 ### Data persistence
 * All objects savable and plotable (where meaningful)
 * Ability to save a Project
+
+### Plug-ins
+* Command line and in-script plug-in management
 
