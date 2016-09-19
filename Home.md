@@ -25,5 +25,3 @@ Currently, Quantarhei is at its experimental stage. Current version is 0.0.4.
 Quantarhei is available in source form on [GitHub](https://github.com/tmancal74/quantarhei). Its distributions are available from [PyPI](https://pypi.python.org/pypi) for install with the `pip` command. Just type on the command line
 
     pip install quantarhei
-
-[Theory behind Quantarhei](https://github.com/tmancal74/quantarhei/docs/quantarhei_theory.html.LyXconv/quantarhei_theory.html)
