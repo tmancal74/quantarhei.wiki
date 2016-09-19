@@ -22,5 +22,8 @@ The manager handles the following tasks:
 * Unit conversion and default units definition
 * Automatic basis conversion of certain quantum objects
 * Plug-in registration and selection
+* Project directory and file keeping
+
+In future, the manager will also handle a GUI to enable a user friendly management of Quantarhei's set-up and plug-in and project management.
 
     
