@@ -1,4 +1,4 @@
-In programs with a graphical user interface (GUI), you can often find a menu where you can configure your program´s behaviour. Quantarhei also provides means to configure its behaviour. Instead of a menu, there is a class called 'Manager' whose purpose is to allow modification of Quantarhei standard behaviour. Even such things as [[management of units|Management of units]] is handled by this class.
+In programs with a graphical user interface (GUI), you can often find a menu where you can configure your program´s behaviour. Quantarhei also provides means to configure its behaviour. Instead of a menu, there is a class called 'Manager' whose purpose is to allow modification of Quantarhei standard behaviour. Even such things as [[management of units|Management of units]] is handled by this class behind the scene.
 
 The Manager class is a singleton. It only has one instance, and by multiple calls to its constructor you obtain one and the same object again (so we will call its instance "the manager" here). Most often you do not need to talk to the Manager class at all, but if you need to, this is the way to access is
 
