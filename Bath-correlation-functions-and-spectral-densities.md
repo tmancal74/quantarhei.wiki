@@ -1,4 +1,4 @@
-Bath (or energy gap) correlation functions and spectral densities are some of the most important quantities in the theory of open molecular systems and the theory of their spectroscopy. Quantarhei provides the most common forms of these functions to be used as essential inputs for calculations of open quantum system dynamics. 
+Bath (or energy gap) correlation functions and spectral densities are some of the most important quantities in the theory of open quantum systems and the theory of their spectroscopy. Quantarhei provides the most common forms of these functions to be used as essential inputs for calculations of open molecular quantum system dynamics. 
 
 ## Bath correlation function
 
@@ -36,7 +36,28 @@ Fourier transform of the Correlation function is sometimes called spectral densi
 
 ## Spectral density
 
-Bath correlation function and its Fourier transform are temperature dependent quantities. To specify system-bath interaction on a similar level as a Hamiltonian operator does, one would like to find a temperature independent quantity which would do the job.
+Bath correlation function and its Fourier transform are temperature dependent quantities. To specify system-bath interaction on a similar level as a Hamiltonian operator does, one would like to find a temperature independent quantity which would do the job. 
+
+In Quantarhei, spectral density is obtained from the same set of parameters as the correlation function. In fact, despite that it is a frequency dependent quantity, you can use both TimeAxis and FrequencyAxis objects to create it. Let us assume we use the same 'params' dictionary as above.
+
+    from quantarhei import SpectralDensity
+    import numpy
+
+    ta = TimeAxis(0.0, 1000, 0.1)
+    fa = ta.get_FrequencyAxis()
+
+    sp_1 = SpectralDensity(ta, params)
+    sp_2 = SpectralDensity(fa, params)
+
+    print(numpy.allclose(sp_1.data,sp_2.data)
+
+This code will produce 
+
+    True
+
+because the TimeAxis will be internally converted to a FrequencyAxis.
+
+
 
 ### References
 
