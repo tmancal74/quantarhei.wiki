@@ -26,4 +26,4 @@ Quantarhei is available in source form on [GitHub](https://github.com/tmancal74/
 
     pip install quantarhei
 
-[Theory behind Quantarhei]()
+[Theory behind Quantarhei](https://github.com/tmancal74/quantarhei/docs/quantarhei_theory.html.LyXconv/quantarhei_theory.html)
