@@ -25,3 +25,11 @@
 * Lindblad theory
 
 ### Density matrix propagation
+
+* Coherent propagation of density matrix
+* Dissipative dynamics with arbitrary tensor
+
+### Data persistence
+* All objects savable and plotable (where meaningful)
+* Ability to save a Project
+
