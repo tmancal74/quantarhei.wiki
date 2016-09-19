@@ -9,4 +9,19 @@
 
 ### Spectroscopy
 * Linear absorption 
+* (Time resolved) Fluorescence
+* Impulsive 2DES
+* CD of molecular aggregates
 
+### Dissiption theories
+* Standard Redfield
+* Time-dependent standard Redfield
+* Modified Redfield
+* Time-dependent Modified Redfield
+* Non-equilibrium Modified Redfield
+* Standard Foerster theory
+* Non-equilibrium Foerster (time dependent)
+* Combined Foerster-Redfield (Weak-Strong) theory
+* Lindblad theory
+
+### Density matrix propagation
