@@ -7,5 +7,8 @@
 ### Code and Usage
 * [[Simple Code Examples|Simple Code Examples]]
 
-### Organisation of the Quantarhei package
+### Organisation of the package
 * [[Helpful technicalities| Helpful technicalities]]
+
+### Quantarhei 1.0 wish list
+* [[List of Quantarhei 1.0 features|List of Quantarhei 1.0 features]]
