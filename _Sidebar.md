@@ -4,7 +4,7 @@
 * [[Home|Home]]
 * [[Quantarhei Philosophy|Quantarhei Philosophy]]
 
-### Code and Usage
+### Code Examples and Usage
 * [[Simple Code Examples|Simple Code Examples]]
 
 ### Organisation of the package
