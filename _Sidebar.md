@@ -2,6 +2,7 @@
 
 ### General
 [[Home|Home]]
+[[Quantarhei Philosophy|Quantarhei Philosophy]]
 
 ### Code and Usage
 [[Simple Code Examples|Simple Code Examples]]
