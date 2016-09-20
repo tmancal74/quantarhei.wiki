@@ -13,11 +13,13 @@ The following units are supported:
 
 | Units  | Description| Conversion factor |
 |:------:|:-----------|------------------:|
+|  int   | internal units          | 1.0  |
 | rad/fs | radians per femtosecond | 1.0  |
-| int    | internal units       | now 1.0 |
 | eV     | electron Volts          | ...  |
 | THz    | tera Herz               | ...  |
+| J      | Joules                  | ...  |
+| SI     | Joules                  | ...  |
 
-'J' ... Joules
+Internal units are rad/fs, but in future, the user will have a choice of different internal units. 
 
-'SI' ... Joules
+Usage of SI units 'J' or 'SI' is not recommended. They are here for the sake of completeness, but the numbers corresponding to atomic quantities expressed on SI units are extremely small and not suitable for numerics at all.
