@@ -1,3 +1,7 @@
+### Default units
+
+**rad/fs**
+
 ### Usage
 
 Units of energy are controlled by the *energy_units* context manager. The usage is like this
