@@ -1,7 +1,7 @@
 # Welcome to the Quantarhei wiki!
 
 ### What is Quantarhei
-Quantarhei is a Molecular Open Quantum Systems Simulator written predominantly in Python. Its name is derived from the famous aphorism "[Panta rhei](https://en.wikipedia.org/wiki/Heraclitus#Panta_rhei.2C_.22everything_flows.22)" of the Greek philosopher [Heraclitus of Ephesus](https://en.wikipedia.org/wiki/Heraclitus). "Pantarhei" means "Everything flows" or "Everything is in flux" which is quite fitting when you change Panta into Quanta. 
+Quantarhei is a Molecular Open Quantum Systems Simulator written predominantly in Python. Its name is derived from the famous aphorism "[Panta rhei](https://en.wikipedia.org/wiki/Heraclitus#Panta_rhei.2C_.22everything_flows.22)" of the Greek philosopher [Heraclitus of Ephesus](https://en.wikipedia.org/wiki/Heraclitus). "Panta rhei" means "Everything flows" or "Everything is in flux" which is quite fitting when you change Panta into Quanta. 
 
 In "Quantarhei" the last four letter ("rhei") should be written in Greek, i.e. (using LateX convention) "\rho \epsilon \iota". Unfortunately, I don't know how to render it here. 
 
@@ -19,7 +19,7 @@ Dive into Quantarhei here:
 * [[Simple Code Examples|Simple Code Examples]]
 
 ### Status of Quanterhei
-Currently, Quantarhei is at its experimental stage. Current version is 0.0.4. 
+Currently, Quantarhei is at its experimental stage. Current version is 0.0.5 (as of September 20, 2016)
 
 ### How to Download
 Quantarhei is available in source form on [GitHub](https://github.com/tmancal74/quantarhei). Its distributions are available from [PyPI](https://pypi.python.org/pypi) for install with the `pip` command. Just type on the command line
