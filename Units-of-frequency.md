@@ -26,7 +26,7 @@ The units in a table below are supported. Conversion factor is expressed using v
 |:------:|:-----------|------------------:|
 |  int   | internal units          | 1.0  |
 | rad/fs | radians per femtosecond | 1.0  |
-| 1/cm   | inverse centimeters     | const.pi*const.c*2.0e-13 |
+| 1/cm   | inverse centimeters     | const.pi* const.c*2.0e-13 |
 | THz    | tera Herz               | const.pi*2.0e-03 |
 | Hz     | Hz                      | ... |
 | SI     | Hz                      | ... |
