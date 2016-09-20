@@ -32,3 +32,23 @@ The units in a table below are supported. Conversion factor is expressed using v
 | SI     | Hz                      | ... |
 
 Internal units are rad/fs, but in future, the user will have a choice of different internal units. 
+
+### Special conversions
+
+The frequencies can be converted to nano meters *nm*. This can be useful e.g. for plotting absorption spectra.
+
+    import quantarhei as qr
+    
+    ta = qr.TimeAxis(0.0, 1000, 0.5)
+
+    with qr.energy_units("1/cm"):
+        m = qr.Molecule("Molecule",[0.0,10000.0])
+
+    m.set_dipole(0,1,[0.0, 1.0, 0.0])
+    abs = qr.AbsSpect(ta,m)
+
+    with qr.frequency_units("nm"):
+       abs.plot()
+
+This will result in an absorption spectrum plot against the wavelength axis.
+    
