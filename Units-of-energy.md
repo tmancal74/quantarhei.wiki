@@ -11,13 +11,12 @@ Units of energy are controlled by the *energy_units* context manager. The usage 
 
 The following units are supported:
 
-'rad/fs' ... radians per femtosecond
-
-'int' ... internal units (usually rad/fs, but could be set into something else)
-
-'eV' ... electron Volts
-
-'THz' ... Tera Herz
+| Units  | Description| Conversion factor |
+|:------:|:-----------|------------------:|
+| rad/fs | radians per femtosecond | 1.0  |
+| int    | internal units       | now 1.0 |
+| eV     | electron Volts          | ...  |
+| THz    | tera Herz               | ...  |
 
 'J' ... Joules
 
