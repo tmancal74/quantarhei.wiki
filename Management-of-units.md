@@ -1,4 +1,6 @@
-Quantarhei provides a (to some extent) automatic handling of units of physical quantities like energy, time, frequency etc. As a Default it uses units which are used internally for numerical calculations. These are the following: time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one, etc.. These units, however, might not be the ones in which you are used to think. Quantarhei therefore provides so-called context managers to enable you to work in units of your choice when you work with certain objects. 
+Quantarhei provides a (to some extent) automatic handling of units of physical quantities like energy, time, frequency etc. As a default it uses units which are used internally for numerical calculations. These are the following: time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one, etc.. These units, however, might not be the ones in which you are used to think. Quantarhei therefore provides so-called context managers to enable you to work in units of your choice when you work with certain objects. 
+
+### Context managers
 
 We will use Hamiltonian as an example. [[Here|Two level Molecule]] we showed how to create a Hamiltonian of a two level molecule. This was done without any context manager so the default units were used. Let us create a Hamiltonian with the units of inverse centimeters. This energy unit is common in spectroscopy.
 
@@ -57,5 +59,25 @@ We get the following output
 
 While the former output is converted to eV, the latter is still in the internal units. 
 
-Context managers handling units can be arbitrarily nested.
+### Using multiple context managers
+
+Context managers handling units can be arbitrarily nested. Here for instance, we use inverse centimeters for energy and Debyes for dipole moment
+
+
+    from quantarhei import dipole_units
+    from quantarhei import energy_units
+
+    with energy_units("1/cm"):
+        with dipole_units("debye"):
+            en = [0.0, 10000]
+            dd = [1.0, 0.0, 0.0]
+            m = Molecule("A", en)
+            m.set_dipole(0,1,dd)
+
+With more than two context managers one would already have an unconveniently deep indentation. Python allows to specify several context managers in one 'with' statement.
+
+    with energy_units("1/cm"), dipole_units("debye"):
+        something_to_do()
+
+
 
