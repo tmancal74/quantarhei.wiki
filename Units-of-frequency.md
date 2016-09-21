@@ -1,6 +1,6 @@
 ### Default units
 
-**rad/fs**
+``rad/fs``
 
 ### Relation to other quantities
 
