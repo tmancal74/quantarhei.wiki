@@ -80,4 +80,6 @@ With more than two context managers one would already have an unconveniently dee
         something_to_do()
 
 
+### Setting units globally
 
+The units management so far discussed is provided for convenience. All calculations are do in the internal Quantarhei units, no matter how the "current" units are set. The context mamagers are meant to allow the user to briefly switch to different units to conveniently define quantities. To be sure that units are not mixed up in internal calculations, Quantarhei always works with these internal units when outside the context manager. Nevertheless, if you trust that all internal calculations are either protected by their own context manager enforcing internal units, or that they are done with private "_data" attributes which ARE ALWAYS in internal units, you might as well want to set some units for all your session and not bother with an additional indent.
