@@ -90,4 +90,5 @@ The units management so far discussed is provided for convenience. All calculati
     uspec = dict(energy="1/cm", dipole="debye")
     m.set_current_units(uspec)
 
-You can of course still use context managers to temporarily switch units anywhere in your script.
+From now on, energy will be always understood in the units of inverse centimeters. You can of course still use context managers to temporarily switch units anywhere in your script, and the setting does not influence the units in which calculations are done internally.
+
