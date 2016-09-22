@@ -28,7 +28,7 @@
 * Dissipative dynamics with arbitrary tensor
 
 ### Spectroscopy
-* Linear absorption 
+* [[Linear absorption|Linear Absorption]]
 * (Time resolved) Fluorescence
 * Impulsive 2DES
 * CD of molecular aggregates
