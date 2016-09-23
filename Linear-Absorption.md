@@ -10,3 +10,7 @@ This molecule has no absorption, because no transition dipole was specified. Nev
     ta = TimeAxis(0.0, 2000, 5.0)
     a1 = AbsSpect(ta, m)
 
+The spectrum is calculated by ``calculate()`` method of the ``AbsSpect`` class. At this moment it would however raise an exception. We need to specify at least the transition dipole moment for one transition, in which case natural Lorenzian linewidth is calculated.
+
+    m.set_dipole(0,1,[0.0, 1.0, 0.0])
+    a1.calculate(rwa = 1.0)
