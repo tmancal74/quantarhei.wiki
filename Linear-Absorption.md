@@ -44,3 +44,11 @@ Now we can set the energy gap correlation function for the molecule, and calcula
 
 This new calculation results in a much broader absorption line.
 
+### Absorption of an aggregate
+
+Interaction between molecules can change absorption spectra significantly.
+
+### Absorption calculated from excitation dynamics
+
+So far we have ignored in our calculations one important aspect of the excitation by light, namely that it might induce some excited state dynamics. 
+
