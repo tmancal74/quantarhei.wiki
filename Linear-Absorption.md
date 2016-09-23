@@ -14,3 +14,5 @@ The spectrum is calculated by ``calculate()`` method of the ``AbsSpect`` class. 
 
     m.set_dipole(0,1,[0.0, 1.0, 0.0])
     a1.calculate(rwa = 1.0)
+
+The parameter rwa species the frequency which is subtracted 
