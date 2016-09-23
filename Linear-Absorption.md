@@ -1,4 +1,4 @@
-Quantarhei can calculate absorption spectra based on the information specified in the 'Molecule' or 'Aggregate' objects. The simplest molecule can be specified like this:
+Quantarhei can calculate absorption spectra based on the information specified in the ``Molecule`` or ``Aggregate`` objects. The simplest molecule can be specified like this:
 
     from quantarhei import Molecule
 
@@ -15,4 +15,4 @@ The spectrum is calculated by ``calculate()`` method of the ``AbsSpect`` class. 
     m.set_dipole(0,1,[0.0, 1.0, 0.0])
     a1.calculate(rwa = 1.0)
 
-The parameter rwa species the frequency which is subtracted 
+The parameter ``rwa`` species the frequency which is subtracted from the transition frequencies of the molecule to make Fourier transform easier. It is advisable to submit something similar to the average frequency of the transitions.
