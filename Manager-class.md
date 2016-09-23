@@ -19,7 +19,7 @@ if you use the very early Quantarhei version 0.0.4.
 
 The manager handles the following tasks:
 * Quantarhei configuration files in $HOME/.quantarhei directory
-* Unit conversion and default units definition
+* Unit conversion and default units definition (see [[Management of Units|Management of Units]])
 * Automatic basis conversion of certain quantum objects
 * Plug-in registration and selection
 * Project directory and file keeping
