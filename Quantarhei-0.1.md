@@ -1,0 +1,32 @@
+### Problem definition features
+* Full control over [[units of energy|Units of energy]], [[frequency|Units of frequency]], wavelength and distance
+* Full control over basis representation of quantum operators
+
+### Building blocks
+* N-level molecules with vibrational modes
+* Non-adiabatic couplings between electronic states
+* CT states within molecules
+
+### Models
+* Purely electronic Frenkel exciton model with 2 level molecules, no adiabatic coupling, no CT states
+* Electronic Frenkel exciton model with arbitrary number of linearly coupled vibrational modes per site (2 level molecules, no CT states)
+
+### Dissiption theories
+* Standard Redfield
+* Time-dependent standard Redfield
+* Standard Foerster theory
+* Combined Foerster-Redfield (Weak-Strong) theory
+* Lindblad theory
+
+### Density matrix propagation
+
+* Coherent propagation of density matrix
+* Dissipative dynamics with arbitrary tensor
+
+### Spectroscopy
+* [[Linear absorption|Linear Absorption]]
+* (Time resolved) Fluorescence
+
+### Data persistence
+* All objects savable and plotable (where meaningful)
+
