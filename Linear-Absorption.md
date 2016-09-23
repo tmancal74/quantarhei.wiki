@@ -19,7 +19,7 @@ The parameter ``rwa`` species the frequency which is subtracted from the transit
 
 ### Absorption of a molecule embedded in an environment
 
-The spectrum calculated above corresponds to gas phase situation (with the idealisation that molecules do not move and collide). More often one needs to take into account some environment surrounding and interacting with the molecule. Such environment causes the electronic transition energy of the molecule to fluctuate. We can specify the so-called energy gap correlation function for the transition and use it to calculate absorption spectrum. Correlation function is specified by a dictionary of parameters, and created like this (see also [[Bath Correlation Function|]] section)
+The spectrum calculated above corresponds to gas phase situation (with the idealisation that molecules do not move and collide). More often one needs to take into account some environment surrounding and interacting with the molecule. Such environment causes the electronic transition energy of the molecule to fluctuate. We can specify the so-called energy gap correlation function for the transition and use it to calculate absorption spectrum. Correlation function is specified by a dictionary of parameters, and created like this (see also [[Bath correlation functions and spectral densities|Bath correlation functions and spectral densities]] section)
 
     from quantarhei import CorrelationFunction
 
