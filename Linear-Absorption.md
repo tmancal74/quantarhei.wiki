@@ -14,6 +14,8 @@ The spectrum is calculated by ``calculate()`` method of the ``AbsSpect`` class. 
 
     m.set_dipole(0,1,[0.0, 1.0, 0.0])
     a1.calculate(rwa = 1.0)
+   
+    a1.plot()
 
 The parameter ``rwa`` species the frequency which is subtracted from the transition frequencies of the molecule to make Fourier transform easier. It is advisable to submit something similar to the average frequency of the transitions.
 
@@ -32,4 +34,13 @@ The spectrum calculated above corresponds to gas phase situation (with the ideal
     # default units
     with energy_units("1/cm"):
         cfce1 = CorrelationFunction(ta,cfce_params)
+
+Now we can set the energy gap correlation function for the molecule, and calculate the spectrum anew
+
+    m.set_egcf((0,1),cfce1)
+    a1.calculate(rwa=1.0)
+
+    a1.plot()
+
+This new calculation results in a much broader absorption line.
 
