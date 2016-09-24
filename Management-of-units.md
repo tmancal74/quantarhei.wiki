@@ -92,11 +92,11 @@ The units management so far discussed is provided for convenience. All calculati
 
 From now on, energy will be always understood in the units of inverse centimeters. You can of course still use context managers to temporarily switch units anywhere in your script, and the setting does not influence the units in which calculations are done internally.
 
-### Setting private units (proposal)
+### Setting protected units (proposal)
 
-When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some notable exceptions to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (e.g. the spectral density). You want to plot the two axes in different units, but they answer to the same type of context manager. 
+When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some exceptions to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (e.g. the spectral density). You want to plot the two axes in different units, but they answer to the same type of context manager. 
 
-This is a somewhat exceptional situation, and it can be solved by setting (temporarily) a private set of units to a selected object. Private units will not be overriden by any context manager nor by global setting. 
+This is a somewhat exceptional situation, and it can be solved by setting (temporarily) a protected set of units to a selected object. Private units will not be overriden by any context manager nor by global setting. 
 
 Any object which is managed by a context manager can be assigned private units
 
@@ -107,19 +107,18 @@ Any object which is managed by a context manager can be assigned private units
         params = dict(ftype="OverdampedBrownian",reorg=20, cortime=100, T=300)
         sd = SpectralDensity(wa,params)
 
-    sd.set_private_units("1/cm")
+    sd.set_protected_units("1/cm")
 
-The private units apply to the values of the sd object, not to the TimeAxis. Now SpectralDensity sd is immune to context managers
+The protected units apply to the values of the sd object, not to the TimeAxis. Now SpectralDensity sd is immune to context managers
 
     with frequency_units("nm"):
         sd.plot()
 
-Private units have to be "released" if the object is to be put back under normal units management.
+Protected units have to be "released" if the object is to be put back under normal units management.
 
-    sd.release_private_units()
+    sd.release_protected_units()
 
-
-
+This technique is used in the ``plot`` method, where you can set units used on both x and y axis (SET LINK TO PLOTTING)
         
 
 
