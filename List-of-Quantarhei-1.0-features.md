@@ -34,7 +34,7 @@
 * CD of molecular aggregates
 
 ### Data persistence
-* All objects savable and plotable (where meaningful)
+* All objects savable and [[plottable|Plottable Quantarhei Objects]] (where meaningful)
 * Ability to save a Project
 
 ### Plug-ins
