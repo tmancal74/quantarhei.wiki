@@ -6,5 +6,8 @@ quantarhei.CorrelationFunction
 
 quantarhei.SpectralDensity
 
+quantarhei.PlottableCollection
+
+
 
 
