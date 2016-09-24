@@ -94,5 +94,7 @@ From now on, energy will be always understood in the units of inverse centimeter
 
 ### Setting private units
 
-When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some notable exception to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension energy (e.g. Fourier transfotm of the energy gap correlation function). You want to plot the two axes in different units, but they answer to the same type of context manager. 
+When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some notable exception to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (e.g. Fourier transform of the energy gap correlation function). You want to plot the two axes in different units, but they answer to the same type of context manager. 
+
+This is a somewhat exceptional situation, and it can be solved by setting (temporarily) a private set of units to a selected object. Private units will not be overriden by any context manager nor by global setting. 
 
