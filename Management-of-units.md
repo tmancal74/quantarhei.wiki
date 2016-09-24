@@ -92,7 +92,7 @@ The units management so far discussed is provided for convenience. All calculati
 
 From now on, energy will be always understood in the units of inverse centimeters. You can of course still use context managers to temporarily switch units anywhere in your script, and the setting does not influence the units in which calculations are done internally.
 
-### Setting private units
+### Setting private units (proposal)
 
 When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some notable exceptions to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (e.g. the spectral density). You want to plot the two axes in different units, but they answer to the same type of context manager. 
 
