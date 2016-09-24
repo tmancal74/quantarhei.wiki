@@ -103,7 +103,7 @@ Any object which is managed by a context manager can be assigned private units
     from quantarhei import FrequencyAxis, SpectralDensity, energy_units
 
     with energy_units("1/cm"):
-        wa = FrequencyAxis(0.0, 1000, 1.0)
+        wa = FrequencyAxis(-500.0, 1000, 1.0)
         params = dict(ftype="OverdampedBrownian",reorg=20, cortime=100, T=300)
         sd = SpectralDensity(wa,params)
 
