@@ -114,6 +114,11 @@ The private units apply to the values of the sd object, not to the TimeAxis. Now
     with frequency_units("nm"):
         sd.plot()
 
+Private units have to be "released" if the object is to be put back under normal units management.
+
+    sd.release_private_units()
+
+
 
         
 
