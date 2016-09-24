@@ -28,5 +28,5 @@
 * (Time resolved) Fluorescence
 
 ### Data persistence
-* All objects savable and plotable (where meaningful)
+* All objects savable and [[plotable|Plotable Quantarhei Objects]] (where meaningful)
 
