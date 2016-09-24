@@ -15,8 +15,8 @@
 ``quantarhei.AbsSpect``
 * x-axis controlled by ``energy_units`` context manager; y-axis in default units
 
-* ``quantarhei.AbsCollection``
-    * collection of AbsSpect objects to be plotted in one plot
+``quantarhei.AbsCollection``
+* collection of AbsSpect objects to be plotted in one plot
 
 
 
