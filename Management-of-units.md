@@ -109,7 +109,7 @@ Any object which is managed by a context manager can be assigned private units
 
     sd.set_private_units("1/cm")
 
-Now SpectralDensity sd is immune to context managers
+The private units apply to the values of the sd object, not to the TimeAxis. Now SpectralDensity sd is immune to context managers
 
     with frequency_units("nm"):
         sd.plot()
