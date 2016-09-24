@@ -94,7 +94,28 @@ From now on, energy will be always understood in the units of inverse centimeter
 
 ### Setting private units
 
-When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some notable exception to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (e.g. Fourier transform of the energy gap correlation function). You want to plot the two axes in different units, but they answer to the same type of context manager. 
+When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some notable exceptions to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (e.g. the spectral density). You want to plot the two axes in different units, but they answer to the same type of context manager. 
 
 This is a somewhat exceptional situation, and it can be solved by setting (temporarily) a private set of units to a selected object. Private units will not be overriden by any context manager nor by global setting. 
 
+Any object which is managed by a context manager can be assigned private units
+
+    from quantarhei import FrequencyAxis
+
+    with energy_units("1/cm"):
+        wa = FrequencyAxis(0.0, 1000, 1.0)
+        params = dict(ftype="OverdampedBrownian",reorg=20, cortime=100, T=300)
+        sd = SpectralDensity(wa,params)
+
+    sd.set_private_units("1/cm")
+
+Now SpectralDensity sd is immune to context managers
+
+    with frequency_units("nm"):
+        sd.plot()
+
+
+        
+
+
+    
