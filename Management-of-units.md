@@ -1,5 +1,6 @@
 Quantarhei provides a (to some extent) automatic handling of units of physical quantities like energy, time, frequency etc. As a default it uses units which are used internally for numerical calculations. These are the following: time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one, etc.. These units, however, might not be the ones in which you are used to think. Quantarhei therefore provides so-called context managers to enable you to work in units of your choice when you work with certain objects. 
 
+
 ### Context managers
 
 We will use Hamiltonian as an example. [[Here|Two level Molecule]] we showed how to create a Hamiltonian of a two level molecule. This was done without any context manager so the default units were used. Let us create a Hamiltonian with the units of inverse centimeters. This energy unit is common in spectroscopy.
@@ -94,9 +95,9 @@ From now on, energy will be always understood in the units of inverse centimeter
 
 ### Setting protected units (proposal)
 
-When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, there might be some exceptions to such a rule. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (e.g. the spectral density). You want to plot the two axes in different units, but they answer to the same type of context manager. 
+When using context manager or a global setting for units, it is assumed that all quantities of the same dimension (e.g. energy) want to be expressed in the same units. However, you might want to have certain object always in certain units, or you want objects of the same dimension expressed on different units. Imagine that you want to plot a function of frequency (which is the same as energy in Quantarhei) and the function has a dimension of energy (consider e. g. the spectral density). You want to plot the two axes in different units, but they answer to the same type of context manager. 
 
-This is a somewhat exceptional situation, and it can be solved by setting (temporarily) a protected set of units to a selected object. Private units will not be overriden by any context manager nor by global setting. 
+This is a somewhat exceptional situation, and it can be solved by setting (temporarily) a protected set of units to a selected object. Protected units will not be overriden by any context manager nor by global setting. 
 
 Any object which is managed by a context manager can be assigned private units
 
