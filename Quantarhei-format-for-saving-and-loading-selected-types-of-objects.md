@@ -1,0 +1,1 @@
+Selected Quantarhei classes can be saved to disk or loaded from the disk. Each object can save itself, and it ca be loaded either by an empty object of its class or by the Quantarhei Manager.
