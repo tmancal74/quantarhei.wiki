@@ -1,4 +1,4 @@
-(See also: [[Units Conversion|Units Conversion]] and [[Quantarhei Manager Class|Quantarhei Manager Class]])
+(See also: [[Units conversion|Units conversion]] and [[Quantarhei Manager class|Quantarhei Manager class]])
 
 Quantarhei provides a (to some extent) automatic handling of units of physical quantities like energy, time, frequency etc. As a default it uses units which are used internally for numerical calculations. These are the following: time is measured in femto-seconds, energy in radians per femto-second, Planck constant divided by two pi is equal to one, etc.. These units, however, might not be the ones in which you are used to think. Quantarhei therefore provides so-called context managers to enable you to work in units of your choice when you work with certain objects. 
 
