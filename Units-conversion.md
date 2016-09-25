@@ -20,5 +20,5 @@ Below we convert from inverse centi meters to electron Volts
     with energy_units("1/cm"):
         C_eV = convert(1000, to="eV")
 
-
+The ``convert`` function searches all types of units used in Quantarhei (energy, dipole, distance, ...) so that the type does not need to be specified.
 
