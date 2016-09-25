@@ -1,3 +1,5 @@
+(See also: [[Units conversion|Units conversion]] and [[Manager class|Manager class]])
+
 ### Default units
 
 ``rad/fs``
