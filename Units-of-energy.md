@@ -1,4 +1,4 @@
-(See also: [[Units conversion|Units conversion]] and [[Manager class|Manager class]])
+(See also: [[Management of units|Management of Units]], [[Units conversion|Units conversion]] and [[Manager class|Manager class]])
 
 ### Default units
 
