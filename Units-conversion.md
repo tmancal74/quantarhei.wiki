@@ -1,4 +1,4 @@
-(See [[Management of Units|Management of Units]])
+(See also [[Management of Units|Management of Units]])
 
 To convert values of physical quantities between different units, Quantarhei provides a simple conversion function. It can be used like this
 
