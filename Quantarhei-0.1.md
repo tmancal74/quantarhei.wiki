@@ -10,6 +10,7 @@
 ### Models
 * Purely electronic Frenkel exciton model with 2 level molecules, no adiabatic coupling, no CT states
 * Electronic Frenkel exciton model with arbitrary number of linearly coupled vibrational modes per site (2 level molecules, no CT states)
+* Several common types of spectral densities and bath correlation functions
 
 ### Dissipation theories
 * Standard Redfield
