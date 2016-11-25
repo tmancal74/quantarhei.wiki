@@ -28,6 +28,7 @@
 ### Spectroscopy
 * [[Linear absorption|Linear Absorption]]
 * (Time resolved) Fluorescence
+* Excitonic cicular dichroism
 
 ### Data persistence
 * All objects [[savable|Savable Quantarhei objects]]  and [[plottable|Plottable Quantarhei Objects]] (where meaningful)
