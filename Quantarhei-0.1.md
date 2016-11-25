@@ -1,6 +1,6 @@
 ### Problem definition features
 * Full control over [[units of energy|Units of energy]], [[frequency|Units of frequency]], [[wavelength|Units of Wavelength]] and distance
-* Full control over basis representation of quantum operators
+* Full control over [[basis representation|Management of representations]] of quantum operators
 
 ### Building blocks
 * N-level molecules with vibrational modes
