@@ -17,18 +17,18 @@
 * [[Time-dependent standard Redfield theory|Time-dependent standard Redfield theory]]
 * [[Standard Foerster theory|Standard Foerster theory]]
 * [[Time-dependent standard Foerster theory|Time-dependent standard Foerster theory]]
-* Combined Foerster-Redfield (Weak-Strong) theory
+* [[Combined Redfield-Foerster (Weak-Strong) theory|Combined Redfield-Foerste theory]]
 * Lindblad theory
 
 ### Density matrix propagation
 
-* Coherent propagation of density matrix
-* Dissipative dynamics with arbitrary tensor
+* [[Coherent propagation|Coherent propagation]] of density matrix and state vector
+* [[Dissipative dynamics with arbitrary tensor|Dissipative dynamics with arbitrary tensor]]
 
 ### Spectroscopy
 * [[Linear absorption|Linear Absorption]]
 * (Time resolved) Fluorescence
 
 ### Data persistence
-* All objects savable and [[plottable|Plottable Quantarhei Objects]] (where meaningful)
+* All objects [[savable|Savable Quantarhei objects]]  and [[plottable|Plottable Quantarhei Objects]] (where meaningful)
 
