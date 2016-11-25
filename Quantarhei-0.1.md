@@ -3,7 +3,7 @@
 * Full control over [[basis representation|Management of representations]] of quantum operators
 
 ### Building blocks
-* N-level molecules with vibrational modes
+* [[N-level molecules|N-level molecules]] with [[vibrational modes|Vibrational modes]]
 * Non-adiabatic couplings between electronic states
 * CT states within molecules
 
