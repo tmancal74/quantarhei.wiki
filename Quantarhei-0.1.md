@@ -13,9 +13,10 @@
 * Several common types of [[spectral densities and bath correlation functions|Bath correlation functions and spectral densities]]
 
 ### Dissipation theories
-* Standard Redfield
-* Time-dependent standard Redfield
-* Standard Foerster theory
+* [[Standard Redfield theory|Standard Redfield theory]]
+* [[Time-dependent standard Redfield theory|Time-dependent standard Redfield theory]]
+* [[Standard Foerster theory|Standard Foerster theory]]
+* [[Time-dependent standard Foerster theory|Time-dependent standard Foerster theory]]
 * Combined Foerster-Redfield (Weak-Strong) theory
 * Lindblad theory
 
