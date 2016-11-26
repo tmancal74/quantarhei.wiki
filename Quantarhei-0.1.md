@@ -8,7 +8,7 @@
 * CT states within molecules
 
 ### Models
-* [[Purely electronic Frenkel exciton model|Purely electronic Frenkel exciton model]] with 2 level molecules, no adiabatic coupling, no CT states
+* [[Purely electronic Frenkel exciton model|Purely electronic Frenkel exciton model]] with 2 level molecules (no adiabatic coupling, no CT states within the molecules)
 * [[Electronic Frenkel exciton model with arbitrary number of linearly coupled vibrational modes|Electronic Frenkel exciton model with arbitrary number of linearly coupled vibrational modes]] per site (2 level molecules, no CT states)
 * Several common types of [[spectral densities and bath correlation functions|Bath correlation functions and spectral densities]]
 
