@@ -1,0 +1,1 @@
+We refer to the second order (in system-bath interaction) relaxation tensor with Markov approximation as Redfield relaxation tensor. The derivation in both its time-dependent and constant coefficient forms is given e.g. in May and Kühn (2000).
