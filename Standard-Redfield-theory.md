@@ -1,5 +1,7 @@
 We refer to the second order (in system-bath interaction) relaxation tensor with Markov approximation as Redfield relaxation tensor. The derivation in both its time-dependent and constant coefficient forms is given e.g. in May and Kühn (2000).
 
+### Creating the tensor
+
 The tensor is represented by the ``RedfieldRelaxationTensor`` class. The tensor elements are calculated in the constructor and stored in the ``data`` attribute of the class
 
     from quantarhei import RedfieldRelaxationTensor
@@ -11,3 +13,8 @@ The tensor is represented by the ``RedfieldRelaxationTensor`` class. The tensor 
     HH.unprotect_basis()
 
 where HH is of the type ``Hamiltonian`` and SBI is of type ``SystemBathInteraction``. For consistency, the Redfield tensor should be calculated within the basis management context so that the current basis corresponds to the eigenbasis of the electronic Hamiltonian. This is how Redfield tensor is properly formulated. However, we need to know how to transform the Hamiltonian into its diagonal basis so we prevent the Hamiltonian from diagonalising automatically by setting its basis outside the context manager as protected. We remove the protection once we are outside the ``eigenbasis_of`` context.
+
+### Why the change of basis
+
+The code for Redfield tensor calculated it in representation of the states which are eigenstates of the Hamiltonian. If we did not apply the context manager, the tensor ``data`` attribute would be understood as being
+in the default basis (which basically is the local basis).
