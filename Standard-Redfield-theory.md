@@ -18,3 +18,16 @@ where HH is of the type ``Hamiltonian`` and SBI is of type ``SystemBathInteracti
 
 The code for Redfield tensor calculated it in representation of the states which are eigenstates of the Hamiltonian. If we did not apply the context manager, the tensor ``data`` attribute would be understood as being
 in the default basis (which basically is the local basis).
+
+### Using ``Aggregate`` class to create Redfield tensor
+
+The intricacies of the creation of the Redfield tensor can be removed from the user by using the ``Aggregate`` class. Let us assume we have created and initialised a list ``mols`` of molecules. We create an aggregate object and build it
+
+    agg = Aggregate(molecules=mols)
+    agg.build()
+
+If the molecules had their interaction with environment specified, we can get the relaxation tensor of any type in the following way
+
+    R = agg.get_RelaxationTensor(...)
+
+
