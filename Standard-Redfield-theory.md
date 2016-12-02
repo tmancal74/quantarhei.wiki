@@ -28,6 +28,6 @@ The intricacies of the creation of the Redfield tensor can be removed from the u
 
 If the molecules had their interaction with environment specified, we can get the relaxation tensor of any type in the following way
 
-    R = agg.get_RelaxationTensor(...)
+    R = agg.get_RelaxationTensor(time, relaxation_theory="standard_Redfield")
 
 
