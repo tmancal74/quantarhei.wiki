@@ -79,6 +79,8 @@ is equivalent to `cf2 += cf1`. When we supply a dictionary of parameters, corres
 
 with the same effect as the two statements above.
 
+Currently, all instances of CorrelationFunction and SpectralDensity require the SAME object of the type TimeAxis. 
+
 ### References
 
 [1] S. Mukamel, Principles of nonlinear spectroscopy, Oxford University Press, Oxford, 1995
