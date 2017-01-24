@@ -57,7 +57,27 @@ This code will produce
 
 because the TimeAxis will be internally converted to a FrequencyAxis.
 
+## More complicated spectral densities
 
+To define more complicated spectral densities and correlation functions, both classes (`CorrelationFunction` and `SpectralDensity`) support addition operation. When two instances of the `CorrelationFunction` class are created, they can be added together as in the following example. 
+
+    cf1 = CorrelationFunction(time, params1)
+    cf2 = CorrelationFunction(time, params2)
+    cf = cf1 + cf2
+
+Here, a new instance `cf` of the class `CorrelationFunction` is created and it stores data created by addition of the data from `cf1` and `cf2`. We can also perform addition "into" one of the objects, e.g.
+
+    cf2 += cf1
+
+in which case the data of `cf1` are added to the data of `cf2` (`cf2` is changed) and no new object is created. A third way to add correlation functions is to use the `add_to_data` method. This method, when supplied with CorrelationFunction object, is equivalent to inplace addition (`+=`), i.e.
+
+    cf2.add_to_data(cf1) 
+
+is equivalent to `cf2 += cf1`. When we supply a dictionary of parameters, corresponding data are added to the instance of `CorrelationFunction` without explicitly creating a new instance. We can do something like this:
+
+    cf2.add_to_data(params1) 
+
+with the same effect as the two statements above.
 
 ### References
 
