@@ -79,7 +79,7 @@ is equivalent to `cf2 += cf1`. When we supply a dictionary of parameters, corres
 
 with the same effect as the two statements above.
 
-Currently, all instances of `CorrelationFunction` and `SpectralDensity` require the SAME object of the type TimeAxis. 
+Currently, all instances of `CorrelationFunction` and `SpectralDensity` which take part in addition require the SAME object of the type TimeAxis. 
 
 ## How non data attributes are handled
 
