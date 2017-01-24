@@ -79,11 +79,16 @@ is equivalent to `cf2 += cf1`. When we supply a dictionary of parameters, corres
 
 with the same effect as the two statements above.
 
-Currently, all instances of CorrelationFunction and SpectralDensity require the SAME object of the type TimeAxis. 
+Currently, all instances of `CorrelationFunction` and `SpectralDensity` require the SAME object of the type TimeAxis. 
 
+## How non data attributes are handled
+
+Instances of `CorrelationFunction` and `SpectralDensity` hold many more attributes than just the data. When adding the instances these attributes are combined in the following way:
+
+...
+ 
 ### References
 
 [1] S. Mukamel, Principles of nonlinear spectroscopy, Oxford University Press, Oxford, 1995
-
 
 
