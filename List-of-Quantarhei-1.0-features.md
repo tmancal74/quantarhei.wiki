@@ -22,6 +22,7 @@
 * Non-equilibrium Foerster (time dependent)
 * Combined Foerster-Redfield (Weak-Strong) theory
 * Lindblad theory
+* Surrogate Hamiltonian method
 
 ### Density matrix propagation
 
@@ -40,3 +41,6 @@
 
 ### Plug-ins
 * Command line and in-script plug-in management
+
+### User friendliness
+* Simple usage of quantarhei computations via configuration files through QTask script
