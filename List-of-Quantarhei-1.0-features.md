@@ -32,12 +32,12 @@
 ### Spectroscopy
 * [[Linear absorption|Linear Absorption]]
 * (Time resolved) Fluorescence
+* Impulsive Pump-probe and Transient grating
 * Impulsive 2DES
 * CD of molecular aggregates
 
 ### Data persistence
 * All objects savable and [[plottable|Plottable Quantarhei Objects]] (where meaningful)
-* Ability to save a Project
 
 ### Plug-ins
 * Command line and in-script plug-in management
