@@ -32,4 +32,4 @@
 * Excitonic cicular dichroism
 
 ### Data persistence
-* All objects [[savable|Savable Quantarhei objects]]  and [[plottable|Plottable Quantarhei Objects]] (where meaningful)
+* All objects [[saveable|Saveable Quantarhei objects]]  and [[plotable|Plotable Quantarhei Objects]] (where meaningful)
