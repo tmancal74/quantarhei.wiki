@@ -18,10 +18,9 @@ Reloading has to be preceded by substantiating the class without parameters, i.e
 
 ### List of Saveable classes
 
-1. ValueAxis
-2. TimeAxis
-3. FrequencyAxis
-4. CorrelationFunction
-5. SpectralDensity
-6. Molecule
-
+1. [[ValueAxis|ValueAxis]]
+2. [[TimeAxis|TimeAxis]]
+3. [[FrequencyAxis|FrequencyAxis]]
+4. [[CorrelationFunction|CorrelationFunction]]
+5. [[SpectralDensity|SpectralDensity]]
+6. [[Molecule|Molecule]]
