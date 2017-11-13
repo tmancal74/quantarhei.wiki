@@ -5,8 +5,7 @@
 ### Building blocks
 * [[2-level molecules|2-level molecules]] with [[vibrational modes|Vibrational modes]]
 * [[Aggregates of molecules|Aggregates of molecules]]
-* Non-adiabatic couplings between electronic states
-* CT states within molecules
+
 
 ### Models
 * [[Purely electronic Frenkel exciton model|Purely electronic Frenkel exciton model]] with 2 level molecules (no non-adiabatic coupling and no CT states within the molecules)
@@ -20,7 +19,7 @@
 * [[Standard Foerster theory|Standard Foerster theory]]
 * [[Time-dependent standard Foerster theory|Time-dependent standard Foerster theory]]
 * [[Combined Redfield-Foerster (Weak-Strong) theory|Combined Redfield-Foerste theory]]
-* Lindblad theory
+* [[Lindblad form|Lindblad form]]
 
 ### Density matrix propagation
 
