@@ -20,7 +20,7 @@
 * [[Standard Foerster theory|Standard Foerster theory]]
 * [[Time-dependent standard Foerster theory|Time-dependent standard Foerster theory]]
 * [[Combined Redfield-Foerster (Weak-Strong) theory|Combined Redfield-Foerste theory]]
-* Lindblad theory
+* [[Lindblad form|Lindblad form]]
 
 ### Density matrix propagation
 
