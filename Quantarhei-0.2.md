@@ -4,6 +4,7 @@
 
 ### Building blocks
 * [[2-level molecules|2-level molecules]] with [[vibrational modes|Vibrational modes]]
+* [[N-level molecules|N-level molecules]] with [[vibrational modes|Vibrational modes]]
 * [[Aggregates of molecules|Aggregates of molecules]]
 * Non-adiabatic couplings between electronic states
 * CT states within molecules
