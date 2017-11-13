@@ -1,5 +1,5 @@
 ### Problem definition features
-* Full control over [[units of energy|Units of energy]], [[frequency|Units of frequency]], [[wavelength|Units of Wavelength]] and distance
+* Full control over [[units of energy|Units of energy]], [[frequency|Units of frequency]], [[wavelength|Units of Wavelength]] and [[length|Units of Length]]
 * Full control over [[basis representation|Management of representations]] of quantum operators
 
 ### Building blocks
