@@ -31,6 +31,6 @@ The units in a table below are supported. Conversion factor is expressed using v
 | J      | Joules                  | 1.0e-15/const.hbar |
 | SI     | Joules                  | 1.0e-15/const.hbar |
 
-Internal units are rad/fs, but in future, the user will have a choice of different internal units. 
+Internal units are 1/fs, but in future, the user will have a choice of different internal units. 
 
 Usage of SI units 'J' or 'SI' is not recommended. They are here for the sake of completeness, but the numbers corresponding to atomic quantities expressed on SI units are extremely small and not suitable for numerics at all.
