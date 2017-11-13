@@ -2,7 +2,7 @@
 
 ### Default units
 
-``rad/fs``
+``1/fs``
 
 ### Usage
 
@@ -23,7 +23,7 @@ The units in a table below are supported. Conversion factor is expressed using v
 | Units  | Description| Conversion factor |
 |:------:|:-----------|------------------:|
 |  int   | internal units          | 1.0  |
-| rad/fs | radians per femtosecond | 1.0  |
+| 1/fs   | cycles per femtosecond  | 1.0  |
 | 1/cm   | inverse centimeters     | const.pi*const.c*2.0e-13 |
 | eV     | electron Volts          | 1.0e-15*const.e/const.hbar |
 | meV    | mili electron Volts     | 1.0e-18*const.e/const.hbar |
