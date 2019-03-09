@@ -30,6 +30,10 @@
 * [[Linear absorption|Linear Absorption]]
 * (Time resolved) Fluorescence
 * Excitonic cicular dichroism
+* Pump-probe spectra with effective lineshape
+* Coherent 2D spectroscopy with effective lineshapes
+* Liouville pathway generation and analysis
 
 ### Data persistence
-* All objects [[saveable|Saveable Quantarhei objects]]  and [[plotable|Plotable Quantarhei Objects]] (where meaningful)
+* All objects [[saveable|Saveable Quantarhei objects]] and [[plotable|Plotable Quantarhei Objects]] (where meaningful)
+* Selected objects with [[savable data| DataSavable Quantarhei Objects]] (e.g. spectra or correlation functions) for plotting by means outside Quantarhei
