@@ -9,8 +9,8 @@
 
 ### Models (implemented)
 * [[Purely electronic Frenkel exciton model|Purely electronic Frenkel exciton model]] with 2 level molecules (no non-adiabatic coupling and no CT states within the molecules)
-* [[Electronic Frenkel exciton model with arbitrary number of linearly coupled vibrational modes|Electronic Frenkel exciton model with arbitrary number of linearly coupled vibrational modes]] per site (2 level molecules, no CT states)
-* Single particle, two particle and N particle approximations for vibrational modes in Frenkel exciton model
+* [[Electronic Frenkel exciton model with an arbitrary number of linearly coupled vibrational modes|Electronic Frenkel exciton model with an arbitrary number of linearly coupled vibrational modes]] per site (2 level molecules, no CT states)
+* Single-particle, two-particle, and N-particle approximations for vibrational modes in the Frenkel exciton model
 * Several common types of [[spectral densities and bath correlation functions|Bath correlation functions and spectral densities]]
 
 ### Dissipation theories (implemented)
@@ -25,10 +25,11 @@
 
 * [[Coherent propagation|Coherent propagation]] of density matrix and state vector
 * [[Dissipative dynamics with arbitrary tensor|Dissipative dynamics with arbitrary tensor]]
+* Dissipative dynamics with [[HEOM|HEOM]]
 
 ### Spectroscopy
 * [[Linear absorption|Linear Absorption]]
-* (Time resolved) Fluorescence
+* (Time-resolved) Fluorescence
 * Excitonic cicular dichroism
 * Pump-probe spectra with effective lineshape
 * Coherent 2D spectroscopy with effective lineshapes
