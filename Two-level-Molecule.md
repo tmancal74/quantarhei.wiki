@@ -6,7 +6,7 @@ Here is one of the ways to import Quantarhei package
 We create a molecule with two states and energies 0.0 and 1.0 (we will discuss units of energy used in Quanterhei elsewhere)
 
     en = [0.0 1.0]
-    M = qr.Molecule("My first two-level molecule",en)
+    M = qr.Molecule(en)
 
 Below we ask the object M to return an object which represents the Hamiltonian operator of the molecule.
 
