@@ -3,7 +3,7 @@
 * Full control over [[basis representation|Management of representations]] of quantum operators
 
 ### Building blocks (implemented)
-* [[2-level molecules|2-level molecules]] with [[vibrational modes|Vibrational modes]]
+* [[N-level molecules|N-level molecules]] with [[vibrational modes|Vibrational modes]]
 * [[Aggregates of molecules|Aggregates of molecules]]
 
 
@@ -18,6 +18,9 @@
 * [[Time-dependent standard Redfield theory|Time-dependent standard Redfield theory]]
 * [[Standard Foerster theory|Standard Foerster theory]]
 * [[Time-dependent standard Foerster theory|Time-dependent standard Foerster theory]]
+* [[Non-equilibrium Foerster theory|Non-equilibrium Foerster theory]]
+* [[Standard Modified Redfield theory|Standard Modified Redfield theory]]
+* [[Non-equilibrium Modified Redfield theory|Non-equilibrium Modified Redfield theory]]
 * [[Combined Redfield-Foerster (Weak-Strong) theory|Combined Redfield-Foerste theory]]
 * [[Lindblad form|Lindblad form]]
 
@@ -25,6 +28,7 @@
 
 * [[Coherent propagation|Coherent propagation]] of density matrix and state vector
 * [[Dissipative dynamics with arbitrary tensor|Dissipative dynamics with arbitrary tensor]]
+* [[External field driven propagations of the density matrix and state vector|External field driven propagations of the density matrix and state vector]]
 * Dissipative dynamics with [[HEOM|HEOM]]
 
 ### Spectroscopy
